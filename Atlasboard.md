@@ -197,6 +197,8 @@ Use descriptive commit messages such as `feat: add task filters` or `fix: handle
 
 Include the steps to reproduce the problem, expected behavior, actual behavior, and relevant logs. Remove passwords, tokens, and personal information before sharing diagnostic output.
 
+## License
 
+This sample project is provided under the MIT License. See the `LICENSE` file for the complete terms.
 
 
