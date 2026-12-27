@@ -351,16 +351,5 @@ This project is distributed under the MIT License.
 
 You are free to use, modify, and distribute this software according to the license terms.
 
----
 
-## 👨‍💻 Authors
-
-**NovaSpace Development Team**
-
-- Frontend Development
-- Backend Development
-- UI/UX Design
-- Quality Assurance
-
----
 
