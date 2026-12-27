@@ -201,6 +201,4 @@ Include the steps to reproduce the problem, expected behavior, actual behavior, 
 
 This sample project is provided under the MIT License. See the `LICENSE` file for the complete terms.
 
-## Credits
 
-Thanks to the maintainers of the tools and libraries used by this project, and to everyone who reports bugs or contributes improvements.
