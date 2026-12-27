@@ -351,5 +351,45 @@ This project is distributed under the MIT License.
 
 You are free to use, modify, and distribute this software according to the license terms.
 
+---
 
+## 👨‍💻 Authors
 
+**NovaSpace Development Team**
+
+- Frontend Development
+- Backend Development
+- UI/UX Design
+- Quality Assurance
+
+---
+
+## 🙌 Acknowledgements
+
+Special thanks to:
+
+- Open-source contributors
+- React community
+- Node.js community
+- MongoDB community
+- Everyone who supports this project
+
+---
+
+## 📬 Contact
+
+For questions and suggestions:
+
+- GitHub: https://github.com/example
+- Website: https://example.com
+- Email: hello@example.com
+
+---
+
+<p align="center">
+  Made with ❤️ by the NovaSpace Team
+</p>
+
+<p align="center">
+  ⭐ If you like this project, consider giving it a star!
+</p>
